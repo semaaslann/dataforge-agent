@@ -41,11 +41,11 @@ DataForge is cloud-agnostic. Users can configure the **Target Cloud** (AWS, Huaw
 
 ```mermaid
 graph LR
-    User[User Input / CSV] --> App[Streamlit App]
-    App --> Agent1[ Agent 1: Architect & DevOps]
-    Agent1 --> Plan[JSON Plan, Docker Code & Diagram]
-    Plan --> Agent2[ Agent 2: FinOps Expert]
-    Agent2 --> Cost[Cost Report]
-    Cost --> Deploy[ Deployment Manager]
-    Deploy --> GitHub[GitHub Repo (Code + Docs)]
-    Deploy --> Notion[Notion Page (Tasks + Budget)]
+    User["User Input / CSV"] --> App["Streamlit App"]
+    App --> Agent1[" Agent 1: Architect & DevOps"]
+    Agent1 --> Plan["JSON Plan, Docker Code & Diagram"]
+    Plan --> Agent2[" Agent 2: FinOps Expert"]
+    Agent2 --> Cost["Cost Report"]
+    Cost --> Deploy[" Deployment Manager"]
+    Deploy --> GitHub["GitHub Repo (Code + Docs)"]
+    Deploy --> Notion["Notion Page (Tasks + Budget)"]
