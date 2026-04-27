@@ -37,6 +37,9 @@ DataForge is cloud-agnostic. Users can configure the **Target Cloud** (AWS, Huaw
 
 ---
 
+## 🎥 Demo
+https://youtu.be/IHhbjTJBRW0
+
 ##  Architecture Flow
 
 ```mermaid
@@ -49,3 +52,4 @@ graph LR
     Cost --> Deploy[" Deployment Manager"]
     Deploy --> GitHub["GitHub Repo (Code + Docs)"]
     Deploy --> Notion["Notion Page (Tasks + Budget)"]
+
